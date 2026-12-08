@@ -1,0 +1,8 @@
+{
+  "name": "Remix La Camera dei Segreti dell\u0027ITET De Viti De Marco",
+  "description": "Escape Room interdisciplinare di Italiano e Informatica a tema Harry Potter per l\u0027orientamento scolastico, con oggetti interattivi, lucchetto a 3 cifre e pannello docente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
